@@ -55,7 +55,7 @@ export const portfolioData = {
     ],
     quote:
       "\"Driven by curiosity, grounded in impact — I build AI that makes a difference.\"",
-    photo: "/profile.jpg",
+    photo: `${import.meta.env.BASE_URL}profile.jpg`,
   },
   projects: [
     {
